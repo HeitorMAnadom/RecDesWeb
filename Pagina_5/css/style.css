@@ -132,10 +132,11 @@ header div.mobile {
 /* = - = - = BANNER = - = - = */
 
 .banner {
-  background-color: #0F1728;
+  background-color: rgb(8, 13, 24);
+  border-bottom: 2px solid rgb(107, 106, 106);
   display: flex;
   flex-direction: column;
-  color: white;
+  color: whitesmoke;
   align-items: center;
   text-align: center;
   padding: 5vw 3.5vw;
@@ -143,7 +144,7 @@ header div.mobile {
 }
 
 .banner p.tags {
-  color: #C2B28F;
+  color: #3975a8;
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.08em;
@@ -157,11 +158,11 @@ header div.mobile {
 }
 
 .banner h2.title-main span {
-  color: #9299A8;
+  color: #3975a8;
 }
 
 .banner p.descricao {
-  color: #E2D4B7;
+  color: #f0ede5;
   font-size: 0.85rem;
   line-height: 1.25;
   font-weight: 600;
@@ -170,36 +171,44 @@ header div.mobile {
 /* = - = - = CONCEITUAL = - = - = */
 
 .conceitual {
-  background-color: #1B263B;
+  background-color: rgb(15, 23, 40);
+  border-bottom: 2px solid gray;
   display: flex;
   flex-direction: column;
-  color: white;
+  color: whitesmoke;
   align-items: center;
   text-align: center;
   padding: 5vw 3.5vw;
-  gap: 1.2vw;
+  gap: 5vw;
+}
+
+.conceitual div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5vw;
 }
 
 .conceitual h2.conc,
 .conceitual h2.onde {
   font-size: 1.4em;
-  color: #F8FAFC;
+  color: whitesmoke;
 }
 
 .conceitual h2.onde span {
-  color: #E2C792;
+  color: #3975a8;
 }
 
 .conceitual p.conceito,
 .conceitual p.ocorrencia {
   font-size: 0.9rem;
   width: 90%;
-  color: #CBD5E1;
+  color: whitesmoke;
 }
 
 .conceitual p.conceito span,
 .conceitual p.ocorrencia span {
-  color: #E2C792;
+  color: #3975a8;
 }
 
 .conceitual img.amostra {
@@ -210,11 +219,11 @@ header div.mobile {
 /* = - = - = CURIOSID = - = - = */
 
 .curiosid {
-  background-color: #334155;
+  background-color: #172b46;
   width: 100%;
   display: flex;
   flex-direction: column;
-  color: white;
+  color: whitesmoke;
   align-items: center;
   text-align: center;
   padding: 5vw 3.5vw;
@@ -223,11 +232,11 @@ header div.mobile {
 
 .curiosid h2 {
   font-size: 1.5rem;
-  color: #FFFFFF;
+  color: whitesmoke;
 }
 
 .curiosid h2 span {
-  color: #F3D59B;
+  color: #f0ede5;
 }
 
 .curiosid ul.curiosid-lista {
@@ -244,17 +253,17 @@ header div.mobile {
 
 .curiosid ul.curiosid-lista li.curiosid-card {
   width: 100%;
-  background-color: whitesmoke;
-  color: #0F1728;
+  background-color: #ffffff;
+  color: #172b46;
   border-radius: 6px;
   padding: 1.2rem;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 5px 18px rgba(23, 43, 70, 0.15);
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   gap: 0.6rem;
-  border: 2px solid #414D69;
+  border: 2px solid #2f3e88;
 }
 
 .curiosid .curiosid-icon img {
@@ -265,27 +274,27 @@ header div.mobile {
 
 .curiosid li.curiosid-card h3 {
   font-size: 1.1rem;
-  color: #0F1728;
+  color: #172b46;
 }
 
 .curiosid li.curiosid-card h3 span {
-  color: #414D69;
+  color: #3975a8;
   font-size: 0.8rem;
 }
 
 .curiosid li.curiosid-card p {
   font-size: 0.85rem;
-  color: #334155;
+  color: #647386;
   line-height: 1.4;
 }
 
 /* = - = - = MODERNO = - = - = */
 
 .moderno {
-  background-color: #E2E8F0;
+  background-color: #f4f7fa;
   display: flex;
   flex-direction: column;
-  color: black;
+  color: #172b46;
   align-items: center;
   text-align: center;
   padding: 5vw 3.5vw;
@@ -294,25 +303,25 @@ header div.mobile {
 
 .moderno h2 {
   font-size: 1.5rem;
-  color: #0F1728;
+  color: #172b46;
 }
 
 .moderno h2 span {
-  color: #8A5A19;
+  color: #3975a8;
 }
 
 .moderno p.permuta-moderna {
   font-size: 0.85rem;
-  color: #334155;
+  color: #647386;
 }
 
 .moderno h3 {
   font-size: 1.2rem;
-  color: #162037;
+  color: #172b46;
 }
 
 .moderno h3 span {
-  color: #a26d23;
+  color: #3975a8;
 }
 
 .moderno ul {
@@ -324,22 +333,23 @@ header div.mobile {
 }
 
 .moderno ul li {
-  background-color: whitesmoke;
-  border: 2px solid #414D69;
+  background-color: #ffffff;
+  border: 1px solid #e2eaf1;
+  box-shadow: 0 5px 18px rgba(23, 43, 70, 0.05);
   padding: 4vw 3vw;
   border-radius: 3px;
 }
 
 .moderno ul li p {
   font-size: 0.85rem;
-  color: #334155;
+  color: #647386;
   line-height: 1.45;
 }
 
 .moderno ul li p span {
   font-family: "Fjalla One", sans-serif;
   font-size: 1.05rem;
-  color: #8A5A19;
+  color: #2f3e88;
   letter-spacing: 0.03em;
   display: inline-block;
   margin-bottom: 0.35em;
@@ -425,7 +435,7 @@ footer p {
 
   header {
     display: flex;
-    background-color: #000000;
+    background-color: #000000af;
     font-size: 0.4rem;
     padding: 0.5vw;
     position: fixed;
@@ -486,6 +496,7 @@ footer p {
   .banner {
     min-height: 520px;
     padding: 90px 12%;
+    background-color: #010123;
     align-items: flex-start;
     justify-content: center;
     text-align: left;
@@ -519,7 +530,7 @@ footer p {
     gap: 50px;
   }
 
-  .conceitual > div {
+  .conceitual>div {
     display: grid;
     grid-template-columns: 1fr 320px;
     gap: 15px 45px;
@@ -643,7 +654,8 @@ footer p {
     line-height: 1.6;
     text-align: left;
   }
-div.rodape {
+
+  div.rodape {
     margin: 0 1.4vw 3vw 1.4vw;
     display: flex;
     justify-content: space-between;
